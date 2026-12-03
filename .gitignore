@@ -1,0 +1,27 @@
+# Local environment and runtime
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+logs/
+.ultralytics/
+server.*
+# Data and checkpoint archives are distributed separately
+*.pt
+*.pth
+*.onnx
+*.zip
+*.rar
+*.7z
+app/examples/*.jpg
+app/examples/*.png
+app/verification.json
+dataset_CV_bootcamp/
+data/raw/
+data/labels/

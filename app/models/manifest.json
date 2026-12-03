@@ -1,0 +1,22 @@
+{
+  "yolo11s": {
+    "file": "yolo11s.pt",
+    "kind": "YOLO",
+    "sha256": "832ace21aeda63f7906ecd071711373bbab8948ca4e0b00a852acca5297c0015",
+    "map50": 0.898381174772538,
+    "map50_95": 0.600056475021246,
+    "training_images": 2862,
+    "training_annotations": "updated",
+    "validation_images": 715,
+    "validation_annotations": "updated",
+    "macro_f1": 0.8674822834065531,
+    "threshold": 0.3,
+    "experiment": "annotation_ablation_v1"
+  },
+  "rtdetr_l": {
+    "file": "rtdetr_l.pt",
+    "kind": "RTDETR",
+    "sha256": "08f204ba87bcda59ff5b60a0b773f8fbaf2372e801ae15c2479c85d8606cc978",
+    "map50": 0.8201
+  }
+}

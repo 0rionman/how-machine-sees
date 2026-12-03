@@ -1,0 +1,23 @@
+[
+  {
+    "file": "submission_yolo11s_conf025.csv",
+    "model": "YOLO11s original baseline",
+    "confidence": 0.25,
+    "private": 0.66756,
+    "public": 0.69078
+  },
+  {
+    "file": "submission_yolo11s_conf045.csv",
+    "model": "YOLO11s original baseline",
+    "confidence": 0.45,
+    "private": 0.66966,
+    "public": 0.6907
+  },
+  {
+    "file": "submission_rtdetr_holdout_conf050.csv",
+    "model": "RT-DETR-L scene holdout",
+    "confidence": 0.5,
+    "private": 0.67586,
+    "public": 0.71891
+  }
+]

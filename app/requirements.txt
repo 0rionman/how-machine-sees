@@ -1,0 +1,2 @@
+ultralytics==8.4.212
+streamlit==1.51.0
