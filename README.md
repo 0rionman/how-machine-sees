@@ -1,5 +1,7 @@
 # How machine sees
 
+[![Project checks](https://github.com/0rionman/how-machine-sees/actions/workflows/checks.yml/badge.svg)](https://github.com/0rionman/how-machine-sees/actions/workflows/checks.yml)
+
 Детекция самолётов, автомобилей и судов на снимках сверху: исследование данных, сравнение YOLO11s и RT-DETR-L, групповые фолды и локальное Streamlit-приложение.
 
 Я подготовил этот учебный проект с AI-помощью: последовательно проверял гипотезы, запускал эксперименты, разбирал ошибки и фиксировал ограничения. Основной сценарий — помочь человеку просматривать снимки; автоматические критичные решения не проверены.
